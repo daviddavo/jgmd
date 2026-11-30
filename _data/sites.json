@@ -1017,6 +1017,14 @@
     },
 
     {
+    "name": "UpSkill Community",
+    "url": "https://www.upskillcommunity.net/settings#your-data",
+    "difficulty": "easy",
+    "notes": "Go to Settings ⮕ Your Data (GDPR) and use the 'Download your data' option to get a machine-readable copy of the personal data held about you.",
+    "domains": ["upskillcommunity.net"]
+    },
+
+    {
         "name": "USACO Guide",
         "url": "https://usaco.guide/settings#user-data",
         "difficulty": "easy",
