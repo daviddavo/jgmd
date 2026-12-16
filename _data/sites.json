@@ -630,6 +630,14 @@
     },
 
     {
+        "name": "NiceScribe",
+        "url": "https://nicescribe.com/privacy#rights",
+        "difficulty": "hard",
+        "email": "support@nicescribe.com",
+        "notes": "Individual transcripts can be exported directly in the app. To request a full copy of your personal account data, email support@nicescribe.com."
+    },
+
+    {
         "name": "Nintendo",
         "url": "https://privacyportal-cdn.onetrust.com/dsarwebform/50b45312-ab08-436b-adc7-79156d8394f7/e0b5b569-7fb1-43c9-befc-0e789ed712fb.html",
         "difficulty": "hard",
