@@ -582,6 +582,13 @@
     },
 
     {
+        "name": "Moot",
+        "url": "https://moot.fyi/settings#your-data",
+        "difficulty": "easy",
+        "notes": "Under 'Your data', select 'Prepare export'. When the archive is ready, select 'Download archive' to save a JSON file with your profile, contributions and imported activity."
+    },
+
+    {
         "name": "Mozilla",
         "url": "https://www.mozilla.org/privacy/#contact",
         "difficulty": "medium",
