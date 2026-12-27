@@ -306,6 +306,12 @@
     },
 
     {
+        "name": "FamilyTreeDNA",
+        "url": "https://help.familytreedna.com/hc/en-us/articles/14860944283407-Downloading-Your-Family-Finder-Data",
+        "difficulty": "medium",
+        "notes": "Turn on two-factor authentication first. Then open Results & Tools, Autosomal DNA, Download Raw Data."
+    },
+    {
         "name": "Fandom",
         "url": "https://community.fandom.com/wiki/Special:DownloadYourData",
         "difficulty": "easy"
