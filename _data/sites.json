@@ -629,6 +629,12 @@
     },
 
     {
+        "name": "MyHeritage",
+        "url": "https://www.myheritage.com/help/en/articles/12851869-how-do-i-download-my-raw-dna-data-file-or-cram-file-from-myheritage",
+        "difficulty": "medium",
+        "notes": "Open Manage DNA kits, choose Download from the kit's menu, and follow the link sent to your email. Only the kit's manager can do this, on a computer or an Android device."
+    },
+    {
         "name": "myWorld",
         "url": "https://www.myworld.com/",
         "difficulty": "hard",
