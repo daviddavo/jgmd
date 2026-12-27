@@ -516,6 +516,12 @@
     },
 
     {
+        "name": "Living DNA",
+        "url": "https://support.livingdna.com/hc/en-us/articles/360011384960-How-do-I-download-my-raw-data",
+        "difficulty": "easy",
+        "notes": "Sign in, open Profiles from the menu under your name, and select Download beside the profile."
+    },
+    {
         "name": "Lolja",
         "url": "https://www.lolja.com.br/privacidade/",
         "difficulty": "hard",
