@@ -9,6 +9,12 @@
     },
 
     {
+        "name": "23andMe",
+        "url": "https://you.23andme.com/tools/data/",
+        "difficulty": "medium",
+        "notes": "Sign in, confirm your date of birth and submit the request for your raw data."
+    },
+    {
         "name": "2K Games",
         "url": "https://support.2k.com/hc/en-us/articles/360022982514",
         "difficulty": "hard",
