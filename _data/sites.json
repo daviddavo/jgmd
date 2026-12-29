@@ -816,6 +816,13 @@
     },
 
     {
+        "name": "Skip The Rest",
+        "url": "https://skiptherest.com/account/data",
+        "difficulty": "easy",
+        "notes": "In your account, open \"Your data\" and press \"Download\". You get one file with your account, sign-ins, payments, mails and questions, and how long each is kept."
+    },
+
+    {
         "name": "Snapchat",
         "meta": "popular",
         "url": "https://support.snapchat.com/en-US/a/download-my-data",
