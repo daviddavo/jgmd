@@ -464,6 +464,13 @@
     },
 
     {
+        "name": "LaunchYay",
+        "url": "https://launchyay.com/account/data",
+        "difficulty": "easy",
+        "notes": "In your dashboard, open \"Your data\" and press \"Download\". You get one file with your account, sign-ins, launches, votes, comments and payments, and how long each is kept."
+    },
+
+    {
         "name": "Liberty Lines",
         "url": "https://www.libertylines.it/en/privacy-policy/",
         "url_it-IT": "https://www.libertylines.it/informativa-sulla-privacy/",
