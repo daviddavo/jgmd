@@ -9,6 +9,12 @@
     },
 
     {
+        "name": "23andMe",
+        "url": "https://you.23andme.com/tools/data/",
+        "difficulty": "medium",
+        "notes": "Sign in, confirm your date of birth and submit the request for your raw data."
+    },
+    {
         "name": "2K Games",
         "url": "https://support.2k.com/hc/en-us/articles/360022982514",
         "difficulty": "hard",
@@ -300,6 +306,12 @@
     },
 
     {
+        "name": "FamilyTreeDNA",
+        "url": "https://help.familytreedna.com/hc/en-us/articles/14860944283407-Downloading-Your-Family-Finder-Data",
+        "difficulty": "medium",
+        "notes": "Turn on two-factor authentication first. Then open Results & Tools, Autosomal DNA, Download Raw Data."
+    },
+    {
         "name": "Fandom",
         "url": "https://community.fandom.com/wiki/Special:DownloadYourData",
         "difficulty": "easy"
@@ -504,6 +516,12 @@
     },
 
     {
+        "name": "Living DNA",
+        "url": "https://support.livingdna.com/hc/en-us/articles/360011384960-How-do-I-download-my-raw-data",
+        "difficulty": "easy",
+        "notes": "Sign in, open Profiles from the menu under your name, and select Download beside the profile."
+    },
+    {
         "name": "Lolja",
         "url": "https://www.lolja.com.br/privacidade/",
         "difficulty": "hard",
@@ -610,6 +628,12 @@
         "notes_it-IT": "Contatta l'assistenza clienti via email e chiedi di accedere ai tuoi dati. Dovresti utilizzare l'email della nazione in cui sei registrato: è nei contatti, in fondo al sito web."
     },
 
+    {
+        "name": "MyHeritage",
+        "url": "https://www.myheritage.com/help/en/articles/12851869-how-do-i-download-my-raw-dna-data-file-or-cram-file-from-myheritage",
+        "difficulty": "medium",
+        "notes": "Open Manage DNA kits, choose Download from the kit's menu, and follow the link sent to your email. Only the kit's manager can do this, on a computer or an Android device."
+    },
     {
         "name": "myWorld",
         "url": "https://www.myworld.com/",
