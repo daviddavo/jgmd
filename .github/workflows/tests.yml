@@ -12,10 +12,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: ruby/setup-ruby@v1
       with:
-        ruby-version: 3.2.0
+        ruby-version: '3.2'
         bundler-cache: true
     - run: script/run_jekyll.sh
 
@@ -24,10 +24,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: ruby/setup-ruby@v1
       with:
-        ruby-version: 3.2.0
+        ruby-version: '3.2'
         bundler-cache: true
     - run: script/validate_json.rb
 
@@ -36,9 +36,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v7
     - uses: ruby/setup-ruby@v1
       with:
-        ruby-version: 3.2.0
+        ruby-version: '3.2'
         bundler-cache: true
     - run: script/check_files_formatting.sh
