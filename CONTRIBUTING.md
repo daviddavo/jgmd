@@ -17,6 +17,13 @@ The sites, urls and additional notes are stored in `_data/sites.json`. If you wa
 - `email_subject`: _(optional)_ Set the subject for the email link. If unset, the default text is "Account Data Request".
 - `email_body`: _(optional)_ Set the body for the email link. If unset, the default text is "Please send me my account data. My username is XXXXXX".
 
+## Service eligibility & no self-promotion
+
+This directory is intended for **established, widely-used websites and services** so users can easily find how to request their personal data from services they already use.
+
+- **No self-promotion or SEO/backlink spam:** Pull requests adding your own newly launched app, personal project, or obscure site with minimal public adoption will be closed without merging.
+- **Notability & affiliation disclosure:** Only add services that have a meaningful, established user base. Adding a well-known service you are affiliated with (e.g., as an employee or maintainer) is welcome and not considered self-promotion, provided you **disclose your affiliation** in the pull request.
+
 ## Contribution checklist
 
 1. Have you updated to the latest version of the project? `git pull`
